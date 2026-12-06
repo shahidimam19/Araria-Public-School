@@ -1,0 +1,638 @@
+{
+  "marquee": [
+    {
+      "MarqId": 723,
+      "MarqTitle": "Araria Public School",
+      "MarqLink": "Www.apsararia.com",
+      "InstId": 1712,
+      "AddedBy": "1712",
+      "UpdatedBy": "1712",
+      "AddedTime": "2021-03-27T00:25:55",
+      "UpdatedTime": "2021-03-27T00:25:55",
+      "IsDeleted": false
+    }
+  ],
+  "notices": [],
+  "gallery": [
+    {
+      "GalleryAttId": 45855,
+      "GalleryId": 3519,
+      "GalleryName": "Mother's Toddler Programme",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/638038534354384346_IMG20221112122001.jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-11-12T12:37:16",
+      "UpdatedTime": "2022-11-12T12:37:16",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "Mother's Toddler Programme",
+        "GalleryDescription": "Mother's Toddler Programme",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 45856,
+      "GalleryId": 3519,
+      "GalleryName": "Mother's Toddler Programme",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/638038542539124141_IMG20221111WA0007.jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-11-12T12:50:54",
+      "UpdatedTime": "2022-11-12T12:50:54",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "Mother's Toddler Programme",
+        "GalleryDescription": "Mother's Toddler Programme",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 45857,
+      "GalleryId": 3519,
+      "GalleryName": "Mother's Toddler Programme",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/638038542546155644_IMG20221112122001.jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-11-12T12:50:54",
+      "UpdatedTime": "2022-11-12T12:50:54",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "Mother's Toddler Programme",
+        "GalleryDescription": "Mother's Toddler Programme",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 31521,
+      "GalleryId": 2660,
+      "GalleryName": "1",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/63786926612864320912.jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-04-30T14:43:32",
+      "UpdatedTime": "2022-04-30T14:43:32",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "school",
+        "GalleryDescription": "school",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 31522,
+      "GalleryId": 2660,
+      "GalleryName": "2",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/63786926612879936783750898_807857283062519_3259136748889833472_n.jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-04-30T14:43:32",
+      "UpdatedTime": "2022-04-30T14:43:32",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "school",
+        "GalleryDescription": "school",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 31523,
+      "GalleryId": 2660,
+      "GalleryName": "3",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/63786926612879936783814937_807858463062401_6594162782466211840_n.jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-04-30T14:43:32",
+      "UpdatedTime": "2022-04-30T14:43:32",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "school",
+        "GalleryDescription": "school",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 31524,
+      "GalleryId": 2660,
+      "GalleryName": "4",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/63786926612895558683886612_807857086395872_2773878806778216448_n.jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-04-30T14:43:32",
+      "UpdatedTime": "2022-04-30T14:43:32",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "school",
+        "GalleryDescription": "school",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 31525,
+      "GalleryId": 2660,
+      "GalleryName": "5",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266129111791FB_IMG_1611385710148.jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-04-30T14:43:32",
+      "UpdatedTime": "2022-04-30T14:43:32",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "school",
+        "GalleryDescription": "school",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 31526,
+      "GalleryId": 2660,
+      "GalleryName": "6",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266134111801FB_IMG_1611385712890.jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-04-30T14:43:32",
+      "UpdatedTime": "2022-04-30T14:43:32",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "school",
+        "GalleryDescription": "school",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 31527,
+      "GalleryId": 2660,
+      "GalleryName": "7",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266134268095FB_IMG_1611385728738.jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-04-30T14:43:32",
+      "UpdatedTime": "2022-04-30T14:43:32",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "school",
+        "GalleryDescription": "school",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 31528,
+      "GalleryId": 2660,
+      "GalleryName": "8",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266134268095FB_IMG_1621871832244.jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-04-30T14:43:32",
+      "UpdatedTime": "2022-04-30T14:43:32",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "school",
+        "GalleryDescription": "school",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 31529,
+      "GalleryId": 2660,
+      "GalleryName": "9",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266134424323FB_IMG_1621880052897.jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-04-30T14:43:32",
+      "UpdatedTime": "2022-04-30T14:43:32",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "school",
+        "GalleryDescription": "school",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 31530,
+      "GalleryId": 2660,
+      "GalleryName": "10",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266134580533IMG_20200122_133753.jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-04-30T14:43:32",
+      "UpdatedTime": "2022-04-30T14:43:32",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "school",
+        "GalleryDescription": "school",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 31531,
+      "GalleryId": 2660,
+      "GalleryName": "11",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266134580533IMG_20210414_131448.jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-04-30T14:43:32",
+      "UpdatedTime": "2022-04-30T14:43:32",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "school",
+        "GalleryDescription": "school",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 31532,
+      "GalleryId": 2660,
+      "GalleryName": "12",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266134737293IMG20170730163021(1).jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-04-30T14:43:32",
+      "UpdatedTime": "2022-04-30T14:43:32",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "school",
+        "GalleryDescription": "school",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 31533,
+      "GalleryId": 2660,
+      "GalleryName": "13",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266757037771DSCN3668.JPG",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-04-30T14:44:34",
+      "UpdatedTime": "2022-04-30T14:44:34",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "school",
+        "GalleryDescription": "school",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 31534,
+      "GalleryId": 2660,
+      "GalleryName": "14",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266757037771FB_IMG_1611385752331(1).jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-04-30T14:44:34",
+      "UpdatedTime": "2022-04-30T14:44:34",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "school",
+        "GalleryDescription": "school",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    },
+    {
+      "GalleryAttId": 38371,
+      "GalleryId": 2660,
+      "GalleryName": "school",
+      "AttachmentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637934203474092925IMG-20210903-WA0000.jpg",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-07-14T18:32:51",
+      "UpdatedTime": "2022-07-14T18:32:51",
+      "IsDeleted": false,
+      "wbGal": {
+        "GalleryId": 0,
+        "GalleryTitle": "school",
+        "GalleryDescription": "school",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "DownloadAttId": 7623,
+      "DownloadId": 1447,
+      "Subtitle": "Prospectus",
+      "DocumentPath": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebDownloads/637869267866571293AdobeScanJul17,2021.pdf",
+      "InstId": 1712,
+      "AddedBy": "4390",
+      "UpdatedBy": "4390",
+      "AddedTime": "2022-04-30T14:46:25",
+      "UpdatedTime": "2022-04-30T14:46:25",
+      "IsDeleted": false,
+      "wbWebDownMas": {
+        "DownloadId": 0,
+        "Title": "Prospectus",
+        "InstId": 0,
+        "AddedBy": null,
+        "UpdatedBy": null,
+        "AddedTime": "0001-01-01T00:00:00",
+        "UpdatedTime": "0001-01-01T00:00:00",
+        "IsDeleted": false
+      }
+    }
+  ],
+  "gallery_downloaded": [
+    {
+      "title": "Mother's Toddler Programme",
+      "group": "Mother's Toddler Programme",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/638038534354384346_IMG20221112122001.jpg",
+      "local": "assets/gallery/638038534354384346_IMG20221112122001.jpg"
+    },
+    {
+      "title": "Mother's Toddler Programme",
+      "group": "Mother's Toddler Programme",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/638038542539124141_IMG20221111WA0007.jpg",
+      "local": "assets/gallery/638038542539124141_IMG20221111WA0007.jpg"
+    },
+    {
+      "title": "Mother's Toddler Programme",
+      "group": "Mother's Toddler Programme",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/638038542546155644_IMG20221112122001.jpg",
+      "local": "assets/gallery/638038542546155644_IMG20221112122001.jpg"
+    },
+    {
+      "title": "1",
+      "group": "school",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/63786926612864320912.jpg",
+      "local": "assets/gallery/63786926612864320912.jpg"
+    },
+    {
+      "title": "2",
+      "group": "school",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/63786926612879936783750898_807857283062519_3259136748889833472_n.jpg",
+      "local": "assets/gallery/63786926612879936783750898_807857283062519_3259136748889833472_n.jpg"
+    },
+    {
+      "title": "3",
+      "group": "school",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/63786926612879936783814937_807858463062401_6594162782466211840_n.jpg",
+      "local": "assets/gallery/63786926612879936783814937_807858463062401_6594162782466211840_n.jpg"
+    },
+    {
+      "title": "4",
+      "group": "school",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/63786926612895558683886612_807857086395872_2773878806778216448_n.jpg",
+      "local": "assets/gallery/63786926612895558683886612_807857086395872_2773878806778216448_n.jpg"
+    },
+    {
+      "title": "5",
+      "group": "school",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266129111791FB_IMG_1611385710148.jpg",
+      "local": "assets/gallery/637869266129111791FB_IMG_1611385710148.jpg"
+    },
+    {
+      "title": "6",
+      "group": "school",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266134111801FB_IMG_1611385712890.jpg",
+      "local": "assets/gallery/637869266134111801FB_IMG_1611385712890.jpg"
+    },
+    {
+      "title": "7",
+      "group": "school",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266134268095FB_IMG_1611385728738.jpg",
+      "local": "assets/gallery/637869266134268095FB_IMG_1611385728738.jpg"
+    },
+    {
+      "title": "8",
+      "group": "school",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266134268095FB_IMG_1621871832244.jpg",
+      "local": "assets/gallery/637869266134268095FB_IMG_1621871832244.jpg"
+    },
+    {
+      "title": "9",
+      "group": "school",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266134424323FB_IMG_1621880052897.jpg",
+      "local": "assets/gallery/637869266134424323FB_IMG_1621880052897.jpg"
+    },
+    {
+      "title": "10",
+      "group": "school",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266134580533IMG_20200122_133753.jpg",
+      "local": "assets/gallery/637869266134580533IMG_20200122_133753.jpg"
+    },
+    {
+      "title": "11",
+      "group": "school",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266134580533IMG_20210414_131448.jpg",
+      "local": "assets/gallery/637869266134580533IMG_20210414_131448.jpg"
+    },
+    {
+      "title": "12",
+      "group": "school",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266134737293IMG20170730163021(1).jpg",
+      "local": "assets/gallery/637869266134737293IMG20170730163021_1_.jpg"
+    },
+    {
+      "title": "13",
+      "group": "school",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266757037771DSCN3668.JPG",
+      "local": "assets/gallery/637869266757037771DSCN3668.JPG"
+    },
+    {
+      "title": "14",
+      "group": "school",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637869266757037771FB_IMG_1611385752331(1).jpg",
+      "local": "assets/gallery/637869266757037771FB_IMG_1611385752331_1_.jpg"
+    },
+    {
+      "title": "school",
+      "group": "school",
+      "url": "https://webcontent.sgp1.digitaloceanspaces.com/content/WebGallery/637934203474092925IMG-20210903-WA0000.jpg",
+      "local": "assets/gallery/637934203474092925IMG-20210903-WA0000.jpg"
+    }
+  ],
+  "extra_downloaded": {
+    "https://www.apsararia.com/assets/css/style.css": "assets/css/style.css",
+    "https://www.apsararia.com/assets/img/favicon.png": "assets/img/favicon.png",
+    "https://www.apsararia.com/assets/img/about_us.png": {
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.apsararia.com/assets/img/about_us.png"
+    },
+    "https://www.apsararia.com/assets/img/about-img.png": {
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.apsararia.com/assets/img/about-img.png"
+    },
+    "https://www.apsararia.com/assets/img/Faci-09-library.png": {
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.apsararia.com/assets/img/Faci-09-library.png"
+    },
+    "https://www.apsararia.com/assets/img/Faci-03-transport.png": {
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.apsararia.com/assets/img/Faci-03-transport.png"
+    },
+    "https://www.apsararia.com/assets/img/slider-bg.jpg": {
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.apsararia.com/assets/img/slider-bg.jpg"
+    },
+    "https://www.apsararia.com/assets/img/school.jpg": "assets/img/school.jpg",
+    "https://www.apsararia.com/assets/img/facilities-img.jpg": "assets/img/facilities-img.jpg",
+    "https://www.apsararia.com/assets/img/practical-knowledge-img.png": {
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.apsararia.com/assets/img/practical-knowledge-img.png"
+    }
+  },
+  "disclosure_pdfs": {
+    "Affiliation Certificate.pdf": {
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.apsararia.com/Affiliation%20Certificate.pdf"
+    },
+    "Trust Deed.pdf": {
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.apsararia.com/Trust%20Deed.pdf"
+    },
+    "NOC.pdf": "assets/docs/NOC.pdf",
+    "RTE.pdf": {
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.apsararia.com/RTE.pdf"
+    },
+    "BuildingCertificate.pdf": "assets/docs/BuildingCertificate.pdf",
+    "Fire Certificate.pdf": {
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.apsararia.com/Fire%20Certificate.pdf"
+    },
+    "Copy Self Certificate.pdf": {
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.apsararia.com/Copy%20Self%20Certificate.pdf"
+    },
+    "Water Certificate.pdf": {
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.apsararia.com/Water%20Certificate.pdf"
+    },
+    "Fee Structure.pdf": {
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.apsararia.com/Fee%20Structure.pdf"
+    },
+    "Academic Calender.pdf": {
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.apsararia.com/Academic%20Calender.pdf"
+    },
+    "SchoolManagingCommittee.pdf": "assets/docs/SchoolManagingCommittee.pdf",
+    "PARENT TEACHER ASSOCIATION.pdf": {
+      "error": "HTTP Error 404: Not Found",
+      "url": "https://www.apsararia.com/PARENT%20TEACHER%20ASSOCIATION.pdf"
+    },
+    "RESULT.pdf": "assets/docs/RESULT.pdf"
+  }
+}

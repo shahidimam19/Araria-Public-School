@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="en">
+  
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>Araria Public School | Admission Enquiry</title>
+	<meta content="" name="keywords">
+	
+	
+	<!-- Favicons -->
+	<link href="assets/img/favicon.png" rel="icon">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+		
+	<link rel="stylesheet" href="assets/css/all.css">
+	<link rel="stylesheet" href="assets/css/all1.css">
+	<!-- She Jobs CSS File -->
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/resp-style.css" rel="stylesheet">
+	<script src="assets/js/flash.js"></script>
+	<style>
+	#break{display:none;}
+th{text-align:center!important;}
+.nb{width:100%; float: left; border-bottom:2px solid #c6c4c4; padding-top:2% 2% 0% ; }
+.nb-news{width:100%; float:left;}
+.nb-img{text-align: center;
+   // border: 1px solid #0095da;
+    //margin: 2px;
+    //height: 50px;
+    font-weight: bold;}
+.nb-caption{color:#ff4967; font-size:16px; font-weight:600;}
+.nb-caption a{color:#02355f;}
+.nb-sub-caption{color:#ff0000; font-size:14px; font-style: italic;}
+
+.nb p{font-size:13px; line-height:15px; color:#454545; margin-bottom:8px;}
+#mob{display:none;}
+
+@media only screen and (max-width: 600px) {
+  #mob{display:block;}
+  #desk{display:none;}
+  .fas.fa-paper-plane,#phone{display:none;}
+  .text{text-align:center;}
+  .mbt{margin-top: 1.5rem!important;}
+  #facilitiesSec .contentArea .text-box{padding-top:7%;}
+  .m-pr-0{padding-right:0px!important;}
+  .ml-xs-5{margin-left: .1rem!important;}
+  #break{display:block;}
+  
+}
+.carousel-indicators{display:none!important;}
+.contact-to input[type="text"] 
+{
+	//padding: 12px 10px;
+	/*width: 30.66%;*/
+	width:100%;
+	font-family: 'Open Sans', sans-serif;
+	/* margin: 12px 0; */
+	border: 1px solid rgba(192, 192, 192, 0.81);
+	color: #626262;
+	background: #FFF;
+	float: left;
+	outline: none;
+	font-size: 0.85em;
+	transition: border-color 0.3s;
+	-o-transition: border-color 0.3s;
+	-ms-transition: border-color 0.3s;
+	-moz-transition: border-color 0.3s;
+	-webkit-transition: border-color 0.3s;
+	box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+	-webkit-box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+	-moz-box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+	-o-box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+	border-radius:0!important;
+}
+.contact-to input[type="text"]:nth-child(2),.contact-to input[type="text"]:nth-child(3){
+	/*margin-left:10px;*/
+}
+.text2 input[type="text"], .text2 textarea {
+	width: 97.7%;
+	margin: 12px 0;
+	border: 1px solid rgba(192, 192, 192, 0.81);
+	color: #626262;
+	font-family: 'Open Sans', sans-serif;
+	outline: none;
+	margin-bottom: 25px;
+	height: 100px;
+	padding: 12px 10px;
+	font-size: 0.85em;
+	transition: border-color 0.3s;
+	-o-transition: border-color 0.3s;
+	-ms-transition: border-color 0.3s;
+	-moz-transition: border-color 0.3s;
+	-webkit-transition: border-color 0.3s;
+	box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+	-webkit-box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+	-moz-box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+	-o-box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+}
+
+.contact-to label
+{
+	color: #000!important;
+	outline: none;
+	/* margin-bottom: 25px; */
+	padding: 12px 0px;
+	font-size: 0.85em;
+	margin-bottom:-5px;
+}
+
+
+
+.contact-to textarea 
+{
+	padding: 12px 10px;
+	/*width: 30.66%;*/
+	width:100%;
+	font-family: 'Open Sans', sans-serif;
+/*	margin: 12px 0;
+*/	border: 1px solid rgba(192, 192, 192, 0.81);
+	color: #000;
+	background: #FFF;
+	float: left;
+	outline: none;
+	font-size: 0.85em;
+	transition: border-color 0.3s;
+	-o-transition: border-color 0.3s;
+	-ms-transition: border-color 0.3s;
+	-moz-transition: border-color 0.3s;
+	-webkit-transition: border-color 0.3s;
+	box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+	-webkit-box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+	-moz-box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+	-o-box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+	height:50px;
+	border-radius:0!important;
+}
+
+.contact-to select 
+{
+	padding-left:10px;
+	/*width: 30.66%;*/
+	width:100%;
+	font-family: 'Open Sans', sans-serif;
+/*	margin: 12px 0;
+*/	border: 1px solid rgba(192, 192, 192, 0.81);
+	color: #626262;
+	background: #FFF;
+	float: left;
+	height:40px!important;
+	outline: none;
+	font-size: 0.85em;
+	transition: border-color 0.3s;
+	-o-transition: border-color 0.3s;
+	-ms-transition: border-color 0.3s;
+	-moz-transition: border-color 0.3s;
+	-webkit-transition: border-color 0.3s;
+	box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+	-webkit-box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+	-moz-box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+	-o-box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.05);
+border-radius:0!important;
+	height:34px!important;
+}
+
+
+.contact-to input[type="text"]:focus, 
+.contact-to select:focus, 
+.contact-to textarea:focus
+{
+border-color:#139596;
+outline: none;
+-webkit-box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.1), 0 0 5px #139596;
+box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.1), 0 0 5px #139596;
+-webkit-transition: all 0.5s linear;
+-moz-transition: all 0.5s linear;
+-o-transition: all 0.5s linear;
+transition: all 0.5s linear;	
+}
+
+
+
+
+.contact-div{width:100%; float: left; margin-bottom:20px;}
+
+
+.cd1{width:245px; float: left;}
+.cd2{width:245px; float: left; margin-left: 1%;}
+.cd2-1{width:245px; float: left; margin-left: 1%;}
+.cd2l{width: 155px;float: left;}
+.cd2r{width: 105px;float: right;}
+
+.cd3{width:245px; float: left; margin-left: 1%;}
+.cd4{width:50%; float: left; margin-left:-1%;}
+.cd5{width:50%; float: left; margin-left: 1%;}
+
+.cd6{width:360px; float: left; margin-left: 1%;}
+.cd6l{width: 175px;float: left; margin-left: 1%;}
+.cd6r{width: 175px;float: right;margin-left: 1%;}
+
+.cd-left{width: 100%;float: left;}
+.cd-right{width: 14%;float: right;}
+
+.cd-left1{width:50%; float: left; margin-top:3%;}
+.cd-right1{width:50%; float: right;}
+
+
+.photo{width: 110px;height: 100px;float:right;margin: -17px 0px 0 30px;border: 1px solid #000;border-radius:5px; background:#fff;}
+.photo-top{width: 114px;height: 100px;float:left;}
+.photo-btm{width:74px; height:32px; float:right; margin:-35px 5px 0 0;}
+#j5{float:left;}
+</style>
+  </head>
+  <body>
+	<!-- Header Section-->
+	<header id="cks-header">
+		<div class="container">
+			<div class="row no-gutters">
+				<div class="col-md-4">
+					<a href="index.html" class="navbar-brand" ><img src="assets/img/logo.png" id="logo" class="img-fluid"/></a>
+				</div>
+				<div class="col-lg-8">
+					<div id="top-header">
+						<div class="d-flex justify-content-end">
+							<div class="d-flex p-1 ml-3">
+								<div class="icon d-flex align-items-center">
+									<i class="fas fa-paper-plane"></i>
+								</div>
+								<div class="text">
+									<span>Email</span>
+									<span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="4a2b3a39153a38232429233a2b260a332b22252564292527">[email&#160;protected]</a></span>
+								</div>
+							</div>
+							<div class="d-flex p-1 ml-3">
+								<div class="icon d-flex align-items-center">
+									<i class="fas fa-mobile-alt" id="phone"></i>
+								</div>
+								<!-- <div class="icon d-flex align-items-center" id="whatsapp">
+								<i class="fab fa-whatsapp"></i>
+								</div> -->
+								<div class="text">
+									<span>Phone</span>
+									<span style="letter-spacing: 1px;">+91 9431205924/ 9128944401</span>
+								</div>
+							</div>
+							<div class="d-flex ml-3">
+								<a href="https://www.parentsalarm.com/" class="btn btn-admissions d-block hl bg-primary" role="button" aria-pressed="true" target="_blank">
+									Login
+								</a>
+								<a href="tc.html" class="btn btn-admissions d-block hl" role="button" aria-pressed="true" target="_blank">
+									Transfer Certificate
+								</a>
+								<a href="Mandatory-Public-Disclosure1.pdf" class="btn btn-admissions d-block d-md-none hl dwa" role="button" aria-pressed="true" target="_blank">
+									Mandatory Public Disclosure
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<nav class="navbar navbar-theme navbar-trans navbar-expand-lg">
+			<div class="container-fluid">
+				<!--Mobile Toggler-->
+				<button class="btn-theme-white btn-sm navbar-toggler collapsed my-2 mx-auto text-center" type="button" data-toggle="collapse" data-target="#navbarDefault"
+					aria-controls="navbarDefault" aria-expanded="false" aria-label="Toggle navigation">
+					View Menu List
+				</button>
+				<!--Menu List-->
+				<div class="navbar-collapse collapse justify-content-center" id="navbarDefault">
+					<ul class="navbar-nav nav-fill w-100">
+						<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+						<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"aria-haspopup="true" aria-expanded="false">About Us</a>
+						<div class="dropdown-menu bg-yallow" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="about.html">Our Introduction</a>
+						<a class="dropdown-item" href="aim.html">Aim & Objective</a>
+						<a class="dropdown-item" href="director.html">From Director's Pen</a>
+						<a class="dropdown-item" href="principal.html">Principal's Desk</a>
+						<a class="dropdown-item" href="motto.html">Our Motto</a>
+						</div>
+						</li>
+						<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"aria-haspopup="true" aria-expanded="false">Academics</a>
+						<div class="dropdown-menu bg-yallow" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="rules.html">Rules Of School</a>
+						<a class="dropdown-item" href="session.html">Academics Sessions</a>
+						<a class="dropdown-item" href="dress.html">School Dress</a>
+						<a class="dropdown-item" href="activity.html">School Activities</a>
+						<a class="dropdown-item" href="house.html">The House System</a>
+						<a class="dropdown-item" href="leave.html">Leave & Attendance</a>
+						<a class="dropdown-item" href="holiday.html">Vacation & Holidays</a>
+						<a class="dropdown-item" href="report.html">Progress Report</a>
+						<a class="dropdown-item" href="school-hour.html">School Hours</a>
+						<a class="dropdown-item" href="philosophy.html">School Philosophy</a>
+						<a class="dropdown-item" href="course.html">Course Of Study</a>
+						<a class="dropdown-item" href="dairy.html">Students Diary</a>
+						</div>
+						</li>
+						<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle active" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"aria-haspopup="true" aria-expanded="false">Admission</a>
+						<div class="dropdown-menu bg-yallow" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="withdrawal.html">Admission & Withdrawal</a>
+						<a class="dropdown-item" href="admission-enquiry.html">Admission Enquiry</a>
+						<a class="dropdown-item" href="fee-rules.html">General Fee Rules</a>
+						</div>
+						</li>
+						<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"aria-haspopup="true" aria-expanded="false">Facility</a>
+						<div class="dropdown-menu bg-yallow" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="library.html">Library</a>
+						<a class="dropdown-item" href="co-curricular.html">Co-Curricular Activies</a>
+						<a class="dropdown-item" href="prize.html">Prizes & Awards</a>
+						<a class="dropdown-item" href="computer.html">Computer & Science Lab</a>
+						</div>
+						</li>
+						<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"aria-haspopup="true" aria-expanded="false">Our Rules</a>
+						<div class="dropdown-menu bg-yallow" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="guideline-student.html">Guidelines for Students</a>
+						<a class="dropdown-item" href="parents.html">Guidelines for Parents</a>
+						<a class="dropdown-item" href="special.html">Special Instruction</a>
+						</div>
+						</li>
+						<li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+						<li class="nav-item"><a class="nav-link" href="download.html">Downloads</a></li>
+						<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+						<li class="nav-item" style=" background: #ed3453;margin-right:5px;"><a class="nav-link hl d-none d-md-block" href="Mandatory-Public-Disclosure1.pdf" target="">Mandatory Public Disclosure</a></li>
+						<!-- <li class="nav-item" style=" background: #ed3453;">
+							<a class="nav-link font-weight-bold" href="https://www.parentsalarm.com/" target="_blank">Login</a> 
+						</li> -->
+					</ul>
+				</div>			
+			</div>			
+		</nav>		
+		<!--/ Menu Nav End /-->
+    </header>
+    <!-- //Header Section -->
+    <!-- //Breadcrumb Section -->
+	<section id="img-breadcrumbSec" class="about-bg align-items-center">
+		<div class="container">			
+			<div class="row">
+				<div class="col-lg-8">
+					<h1>Admission Enquiry</h1>
+					<nav aria-label="breadcrumb">
+						<ol class="breadcrumb px-0">
+							<li class="breadcrumb-item"><a href="index.html"><i class="fas fa-home"></i></a></li>
+							<li class="breadcrumb-item"><a href="#">Home</a></li>
+							<li class="breadcrumb-item" aria-current="page">Admission Enquiry</li>
+						</ol>
+					</nav>
+				</div>		
+			</div>		
+		</div>
+    </section>
+    <!-- //Breadcrumb Section -->	
+    <!-- About Section -->
+	<section id="aboutSec">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-12 mt-3">
+				<div class="sec-title">
+						<h1>Admission Enquiry<span></span></h1>
+					</div>
+				</div>				
+				
+				<section class="col-sm-9 maincontent mt-3"id="j5">
+							<form class="my-form" action="#" method="post">
+							<div class="contact-form">
+							<div class="contact-to">
+
+
+							<div class="contact-div">
+
+							<div class="cd-left">
+
+							<div class="cd1">
+								<label class="al-label">Student Name<span style="color: red;">*</span></label><br>
+								<input type="text" name="StudentName" id="StudentName" placeholder="Student Name" class="form-control">
+								</div>
+
+							<!--<div class="cd2">
+									<span style="float: left; margin-top: -10px;"><label class="al-label">Gender</label></span>
+
+								<div style="float: right; margin-top: -10px;">
+								<span style="margin-left: 10px; float: left;"><input type="checkbox"><label class="al-label">Male</label></span>
+								<span style="float: left;"><input type="checkbox"><label class="al-label">Female</label></span><br>
+								</div>
+
+								<div class="cd2l">
+								<span style="float: left; margin-bottom: 10px;"><label class="al-label">Date of Birth</label></span>
+								<input type="text" class="text"  style="margin-top:-10px;">
+								</div>
+
+								<div class="cd2r">
+								</div>
+
+
+								</div>-->
+
+							<div class="cd2">
+								<label class="al-label">Date of Birth<span style="color: red;">*</span></label><br>
+								<input type="text" name="DateOfBirth" id="DateOfBirth" placeholder="Date of Birth" class="form-control">
+								</div>
+
+							<div class="cd2-1">
+								<label class="al-label">Gender<span style="color: red;">*</span></label><br>
+								<span style="float: left;">
+								<input type="radio" id="Gender" name="Gender" value="1" checked="checked">
+								<label style="margin-left:5px;">Male</label>
+								</span>
+								<span style="float: left; margin-left:10px;">
+								<input type="radio" id="Gender" name="Gender" value="0">
+								<label style="margin-left:5px;">Female</label>
+								</span>
+								</div>
+
+								<div class="clear"></div>
+
+
+
+
+							<div class="contact-div">
+
+
+							<div class="cd1">
+								<label class="al-label">Choice of Board</label><br>
+								<input type="text" name="Board" id="Board" placeholder="Choice of Board" class="form-control">
+								</div>
+							<div class="cd2">
+							  <label>Admission into (Grade)</label><br>
+
+							<select name="ClassOptedForAdm" id="ClassOptedForAdm" class="form-control">
+							<option>Select</option>
+							<option value="8206">LKG</option>
+							<option value="8207">UKG</option>
+							<option value="8208">I</option>
+							<option value="8209">II</option>
+							<option value="8210">III</option>
+							<option value="8211">IV</option>
+							<option value="8212">V</option>
+							<option value="8213">VI</option>
+							<option value="8214">VII</option>
+							<option value="8215">VIII</option>
+							<option value="8216">IX</option>
+							<option value="8218">XI</option>
+							</select>
+							</div>
+							  
+							<div class="cd3">
+							<label>Academic Year</label><br>
+							<select name="Batch" id="Batch"  class="form-control">
+							<option>Select</option>
+							<option value="2428">2022-2023</option>
+							</select>
+
+							  </div>  
+							  <div class="cd1" style="clear:both;">
+								<label class="al-label">School Currently studying in <br>(with the curriculum)</label><br>
+								<input type="text" name="LastSchoolStudied" id="LastSchoolStudied" placeholder="School Currently studying" class="form-control">
+								</div>
+
+							</div>
+
+
+								<div class="clearfix"></div>
+							<h4 class="title-box_primary">Contact Details</h4>
+							<!--<p style="padding-bottom:0; margin-bottom:-1%;"><strong><span style="color:#017acf;">Contact</span> <span style="color: #d16200;">Details</span></strong></p>-->
+
+							<div class="cd1">
+								<label class="al-label">Father's Name<span style="color: red;">*</span></label><br>
+								<input type="text" name="FatherName" id="FatherName" placeholder="Father Name" class="form-control">
+								</div>
+							<div class="cd2">
+								<label class="al-label">Mother's Name<span style="color: red;">*</span></label><br>
+								<input type="text" name="MotherName" id="MotherName" placeholder="Mother Name" class="form-control">
+								</div>
+							<div class="cd2">
+								<label class="al-label">Contact No.<span style="color: red;">*</span></label><br>
+								<input type="text" name="MobileNo" id="MobileNo" placeholder="Contact No" class="form-control">
+								</div>
+							<div class="cd1">
+								<label class="al-label">E-mail<span style="color: red;">*</span></label><br>
+								<input type="text" name="EmailId" id="EmailId" placeholder="Email Address" class="form-control">
+								</div>
+
+							<div class="cd3">
+								<label class="al-label">Correspondence Address<span style="color: red;">*</span></label><br>
+								<input type="text" name="AddressLine1" id="AddressLine1" placeholder="Correspondence Address"class="form-control">
+								</div>
+							</div>
+
+							<!--<div class="cd-right">
+							<div class="photo">
+
+							<div class="photo-top">
+							<img src="images/student.png">
+							</div>
+							<div class="photo-btm">
+							</div>
+
+							</div>
+							</div>-->
+
+
+
+
+							</div>
+
+
+
+
+
+
+							</div>
+
+
+														   
+															   
+														   
+															<div class="clear"></div>
+														   </div>
+								<button class="btn btn-admissions d-block" type="button"  onclick="checkLength()" >Submit</button>
+								
+													   </form>		
+													   </section>
+								 <section class="col-sm-3 maincontent m-t-1 m-b-2"id="j5">
+								 <figure>
+								<img src="assets/img/monogram.png" style="width:100%;"/>
+								</figure>
+							</section>				
+			</div>	
+		</div>
+	</section>
+    <!-- //About Section -->
+	
+	 <!-- Footer Section -->
+	<footer id="footer-sec">
+		<div class="footer-info">
+			<div class="row mt-5">
+				<div class="col-lg-4">
+					<h2 class="heading">Contact Us</h2>
+					<div class="mb-3">
+						<ul class="ft-contact">
+							<li><a href="#">
+									<i class="fas fa-map-marker-alt"></i>
+									Araria Public School <br id="d1"><span style="margin-left: 24px;">Wasiabad, Araria, Bihar 854311</span>
+								</a>
+							</li>
+							<li>
+								<!--<a href="#"><i class="fas fa-phone-alt"></i> 04142 - 293747</a>-->
+							</li>
+							<li>
+								<a href="#"><i class="fas fa-mobile-alt"></i> +91 9431205924 / 9128944401</a>
+							</li>
+							<li>
+								<a href="/cdn-cgi/l/email-protection#ec8d9c9fb39c9e85828f859c8d80ac958d848383c28f8381cc"><i class="fas fa-envelope"></i><span class="__cf_email__" data-cfemail="caabbab995bab8a3a4a9a3baaba68ab3aba2a5a5e4a9a5a7">[email&#160;protected]</span>  </a></span>
+							</li>
+							<li class="social-icon">
+								<a href="#" target=""><i class="fab fa-facebook-square"></i></a>
+								<a href="#" target=""><i class="fab fa-twitter"></i></a>
+								<a href="#" target=""><i class="fab fa-youtube"></i></a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md-2">
+					<h2 class="heading">Quick Links</h2>
+					<div class="mb-3">
+						<ul class="ft-contact">
+							
+							<li>
+								<a href="index.html"><i class="far fa-circle"></i> Home</a>
+							</li>
+							<li>
+								<a href="download.html"><i class="far fa-circle"></i> Downloads</a>
+							</li>
+							<li>
+								<a href="gallery.html"><i class="far fa-circle"></i> Gallery</a>
+							</li>
+							<li>
+								<a href="admission-enquiry.html"><i class="far fa-circle"></i> Admission Enquiry</a>
+							</li>
+							<li>
+								<a href="contact.html"><i class="far fa-circle"></i> Contact us</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md-2">
+					<h2 class="heading">About Us</h2>
+					<div class="mb-3">
+						<ul class="ft-contact">
+							<li>
+								<a href="about.html"><i class="far fa-circle"></i> Our Introduction </a>
+							</li>
+							<li>
+								<a href="aim.html"><i class="far fa-circle"></i> Aim & Objective</a>
+							</li>
+							<li>
+								<a href="director.html"><i class="far fa-circle"></i> From Director's Pen</a>
+							</li>
+							<li>
+								<a href="principal.html"><i class="far fa-circle"></i> Principal's Desk</a>
+							</li>
+							<li>
+								<a href="motto.html"><i class="far fa-circle"></i> Our Motto</a>
+							</li>
+							<!-- <li>
+								<a href="#"><i class="far fa-circle"></i> Teacher's</a>
+							</li>
+							<li>
+								<a href="#"><i class="far fa-circle"></i> Student's</a>
+							</li> -->
+						</ul>
+					</div>
+				</div>
+				<div class="col-md-2">
+					<h2 class="heading">Academics</h2>
+					<div class="mb-3">
+						<ul class="ft-contact">
+							<li>
+								<a href="rules.html"><i class="far fa-circle"></i> Rules Of School</a>
+							</li>
+							<li>
+								<a href="session.html"><i class="far fa-circle"></i> Academics Sessions</a>
+							</li>
+							<li>
+								<a href="dress.html"><i class="far fa-circle"></i> School Dress</a>
+							</li>
+							<li>
+								<a href="activity.html"><i class="far fa-circle"></i> School Activities</a>
+							</li>
+							<li>
+								<a href="house.html"><i class="far fa-circle"></i> The House System</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md-2">
+					<h2 class="heading">Facility</h2>
+					<div class="mb-3">
+						<ul class="ft-contact">
+							<li>
+								  <a href="library.html"><i class="far fa-circle"></i>  Library</a>
+							</li>
+							<li>
+								<a href="co-curricular.html"><i class="far fa-circle"></i> Co-Curricular Activity</a>
+							</li>
+							<li>
+								<a href="prize.html"><i class="far fa-circle"></i> Prizes & Awards</a>
+							</li>
+							<li>
+								<a href="computer.html"><i class="far fa-circle"></i> Computer Lab</a>
+							</li>
+							<li>
+								<a href="special.html"><i class="far fa-circle"></i>Special Instruction</a>
+							</li>
+							<!-- <li>
+								<a href="#"><i class="far fa-circle"></i> House System</a>
+							</li> -->
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="footer-copyright">
+			<div class="container">
+				<div class="row">
+					<p><i class="fas fa-copyright mr-1"></i>  Copyright <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script> document.write(new Date().getFullYear());</script> &nbsp; | &nbsp; Araria  Public School &nbsp; | &nbsp; <br id="break">All Rights Reserved &nbsp; | &nbsp; Design by <a href="https://www.parentsalarm.com/" target="_blank">Parentsalarm</a></p>
+				</div>
+			</div>
+		</div>
+	</footer>
+    <!-- //Footer Section -->
+	
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+ 
+	<script src="assets/js/jquery-3.3.1.slim.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/jquery-3.2.1.min.js"></script>
+	<link href="https://www.parentsalarm.com/Content/Css/jquery-ui.css" rel="stylesheet" />
+<script src="https://code.jquery.com/jquery-1.9.1.js"></script>
+<script src="https://code.jquery.com/jquery-migrate-1.2.1.js"></script>
+<script src="https://www.parentsalarm.com/Scripts/jquery-ui.js"></script>
+<script type="text/javascript">
+// $(document).ready(function () {
+function SaveAdmissionDetails() {
+jQuery.noConflict();
+var url = 'https://www.parentsalarm.com/Service/SaveWebEnquiryDetails';
+var wbEnqDet = {
+StudentName: $('#StudentName').val(), FatherName: $('#FatherName').val(), MotherName: $('#MotherName').val(), AnnualIncome: '', GuardianName: '', AddressLine1: $('#AddressLine1').val(), AddressLine2: '""', MobileNo: $('#MobileNo').val(), AltMobileNo: '', DateOfBirth: $('#DateOfBirth').val(), FathersOccupation: '""', MothersOccupation: '""', BloodGroup: '""', Religion: '""', Nationality: '""', Caste: '""', State: 5, City: 479,
+Pincode: 0, PCity: '""', PState: '""', PPincode: 0, GeoTagging: '', LastClassStudied: '', LastSchoolStudied: $('#LastSchoolStudied').val(), ClassOptedForAdm: $('#ClassOptedForAdm').val(), ReasonForLeaving: '', EnquiryStatus: '', OtherWardStudying: '', Remarks: $('#Board').val(), Photo: '', InstId: 1712, AddedBy: '4390', BatchId: $('#Batch').val(), Gender: $('#Gender').val(), PassedYear: '', EmailId: $('#EmailId').val(), Photo: '',
+}
+$.ajax({
+url: url,
+data: wbEnqDet,
+cache: true,
+type: "POST",
+datatype: 'jsonp',
+//type: "GET",
+//dataType: "jsonp",
+jsonp: "callback",
+success: function (data) {
+//alert("Success");
+$("input[type = 'text']").val('');
+$("textarea").val('');
+$("input[type = 'password']").val('');
+// $("select").empty();
+alert("Thanks for the Enquiry!!!!");
+},
+error: function () {
+//alert("Success");
+$("input[type = 'text']").val('');
+$("textarea").val('');
+$("input[type = 'password']").val('');
+// $("select").empty();
+alert("Thanks for the Enquiry!!!!");
+}
+});
+}
+// });
+</script>
+<script>
+function checkLength() {
+var StudentName = document.getElementById("StudentName");
+var FatherName = document.getElementById("FatherName");
+var MotherName = document.getElementById("MotherName"); var AddressLine1 = document.getElementById("AddressLine1");
+var MobileNo = document.getElementById("MobileNo");
+var DateOfBirth = document.getElementById("DateOfBirth"); var LastSchoolStudied = document.getElementById("LastSchoolStudied");
+var ClassOptedForAdm = document.getElementById("ClassOptedForAdm");
+var Board = document.getElementById("Board"); var Batch = document.getElementById("Batch");
+var Gender = document.getElementById("Gender");
+var EmailId = document.getElementById("EmailId");
+if (StudentName.value.length == 0) {
+alert("Student Name Required");
+StudentName.focus();
+}
+else if (FatherName.value.length == 0) {
+alert("Father Name Required");
+FatherName.focus();
+}
+else if (MotherName.value.length == 0) {
+alert("Mother Name Required");
+MotherName.focus();
+}
+else if (AddressLine1.value.length == 0) {
+alert("Correspondence Address Required");
+AddressLine1.focus();
+}
+else if (MobileNo.value.length == 0) {
+alert("Contact No Required");
+MobileNo.focus();
+}
+else if (DateOfBirth.value.length == 0) {
+alert("Date Of Birth Required");
+DateOfBirth.focus();
+}
+else if (LastSchoolStudied.value.length == 0) {
+alert("School Currently studying Required");
+LastSchoolStudied.focus();
+}
+else if (EmailId.value.length == 0) {
+alert("EmailId Required");
+EmailId.focus();
+}
+else if (Board.value.length == 0) {
+alert("Choice of Board Required");
+Board.focus();
+}
+else if (ClassOptedForAdm.options[ClassOptedForAdm.selectedIndex].text == "Select") {
+alert("Select Admission");
+ClassOptedForAdm.focus();
+}
+else if (Batch.options[Batch.selectedIndex].text == "Select") {
+alert("Select Academic Year");
+Batch.focus();
+}
+else {
+if (MobileNo.value.length == 10) {
+SaveAdmissionDetails();
+}
+else {
+if (MobileNo.value.length != 10) {
+alert("make sure the contact no is 10 digit");
+}
+}
+}
+}
+</script>
+<script>
+$(function ($) {
+$.noConflict();
+$("#DateOfBirth").datepicker({
+numberOfMonths: 1,
+maxDate: new Date(),
+dateFormat: 'mm/dd/yy'
+});
+});
+</script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"a0876be670e54949a5d56f5ef6e1ce78","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+
+</html>
