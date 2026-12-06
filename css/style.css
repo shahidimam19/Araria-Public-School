@@ -97,12 +97,13 @@ button, input, select, textarea {
 .top-bar {
   background: var(--navy-deep);
   color: rgba(255, 255, 255, 0.88);
-  font-size: 0.84rem;
+  font-size: clamp(0.78rem, 1.05vw, 0.88rem);
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  overflow-x: hidden;
 }
 
 .top-bar .container {
-  padding-inline: clamp(10px, 2vw, 24px);
+  padding-inline: clamp(10px, 1.5vw, 24px);
 }
 
 .top-bar-inner {
@@ -110,7 +111,7 @@ button, input, select, textarea {
   flex-wrap: nowrap;
   align-items: center;
   justify-content: space-between;
-  gap: 6px 16px;
+  gap: 6px 10px;
   padding-block: 5px;
 }
 
@@ -119,7 +120,11 @@ button, input, select, textarea {
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
-  gap: 6px 10px;
+  gap: 6px 8px;
+}
+
+.top-bar-meta {
+  min-width: 0;
 }
 
 .top-bar-actions {
@@ -135,7 +140,7 @@ button, input, select, textarea {
 
 .top-bar-meta .top-bar-item:not(:last-child)::after {
   content: "|";
-  margin-left: 6px;
+  margin-left: 4px;
   color: rgba(255, 255, 255, 0.25);
   font-weight: 400;
 }
@@ -161,9 +166,9 @@ button, input, select, textarea {
   align-items: center;
   justify-content: center;
   gap: 5px;
-  padding: 4px 20px;
+  padding: 4px clamp(10px, 1.3vw, 18px);
   border-radius: 999px;
-  font-size: 0.82rem;
+  font-size: clamp(0.76rem, 1vw, 0.86rem);
   font-weight: 600;
   white-space: nowrap;
   background: rgba(255, 255, 255, 0.1);
@@ -1350,7 +1355,7 @@ table.data-table {
 }
 
 /* Responsive Breakpoints */
-@media (max-width: 1080px) {
+@media (max-width: 1180px) {
   .top-bar-inner,
   .top-bar-meta {
     flex-wrap: wrap;
@@ -1360,6 +1365,9 @@ table.data-table {
     flex-wrap: nowrap;
     justify-content: center;
   }
+}
+
+@media (max-width: 1080px) {
   .stats-grid {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -1476,7 +1484,7 @@ table.data-table {
     padding-inline: 14px;
   }
   .top-bar {
-    font-size: 0.78rem;
+    font-size: 0.82rem;
   }
   .top-bar .container {
     padding-inline: 6px;
@@ -1492,7 +1500,7 @@ table.data-table {
     justify-content: center;
     flex-wrap: wrap;
     gap: 4px 6px;
-    font-size: clamp(0.68rem, 3.1vw, 0.78rem);
+    font-size: clamp(0.72rem, 3.2vw, 0.82rem);
   }
   .top-bar-meta .top-bar-item:nth-child(-n+2) {
     display: none;
@@ -1504,7 +1512,7 @@ table.data-table {
     gap: 4px;
   }
   .top-pill {
-    font-size: clamp(0.64rem, 3vw, 0.74rem);
+    font-size: clamp(0.68rem, 3.1vw, 0.78rem);
     padding: 4px clamp(8px, 2.8vw, 15px);
   }
   .top-bar-item {
