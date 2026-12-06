@@ -1352,9 +1352,12 @@ table.data-table {
 /* Responsive Breakpoints */
 @media (max-width: 1080px) {
   .top-bar-inner,
-  .top-bar-meta,
-  .top-bar-actions {
+  .top-bar-meta {
     flex-wrap: wrap;
+    justify-content: center;
+  }
+  .top-bar-actions {
+    flex-wrap: nowrap;
     justify-content: center;
   }
   .stats-grid {
@@ -1497,12 +1500,12 @@ table.data-table {
   .top-bar-actions {
     width: 100%;
     justify-content: center;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 4px;
   }
   .top-pill {
-    font-size: 0.74rem;
-    padding: 3px 16px;
+    font-size: clamp(0.64rem, 3vw, 0.74rem);
+    padding: 4px clamp(8px, 2.8vw, 15px);
   }
   .top-bar-item {
     white-space: nowrap;
