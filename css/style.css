@@ -97,7 +97,7 @@ button, input, select, textarea {
 .top-bar {
   background: var(--navy-deep);
   color: rgba(255, 255, 255, 0.88);
-  font-size: 0.74rem;
+  font-size: 0.84rem;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -156,9 +156,9 @@ button, input, select, textarea {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 4px 10px;
+  padding: 5px 13px;
   border-radius: 999px;
-  font-size: 0.72rem;
+  font-size: 0.82rem;
   font-weight: 600;
   white-space: nowrap;
   background: rgba(255, 255, 255, 0.1);
@@ -1468,11 +1468,11 @@ table.data-table {
     padding-inline: 14px;
   }
   .top-bar {
-    font-size: 0.68rem;
+    font-size: 0.78rem;
   }
   .top-bar-inner {
-    padding-block: 6px;
-    gap: 5px;
+    padding-block: 7px;
+    gap: 6px;
     justify-content: center;
     text-align: center;
   }
@@ -1481,7 +1481,7 @@ table.data-table {
     justify-content: center;
     flex-wrap: nowrap;
     gap: 8px;
-    font-size: clamp(0.58rem, 2.6vw, 0.68rem);
+    font-size: clamp(0.68rem, 3.1vw, 0.78rem);
   }
   .top-bar-meta .top-bar-item:nth-child(-n+2),
   .top-phone-alt {
@@ -1490,12 +1490,12 @@ table.data-table {
   .top-bar-actions {
     width: 100%;
     justify-content: center;
-    flex-wrap: nowrap;
-    gap: 5px;
+    flex-wrap: wrap;
+    gap: 6px;
   }
   .top-pill {
-    font-size: 0.64rem;
-    padding: 3px 7px;
+    font-size: 0.74rem;
+    padding: 4px 10px;
   }
   .top-bar-item {
     white-space: nowrap;
